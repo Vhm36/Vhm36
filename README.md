@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Rabit — Võ Hoàng Minh, full-stack developer" />
+  <img src="https://raw.githubusercontent.com/Vhm36/Vhm36/main/assets/banner.svg" width="100%" alt="Rabit — Võ Hoàng Minh, full-stack developer" />
 </div>
 
 <p align="center">
@@ -19,7 +19,7 @@ I enjoy taking an idea from interface design through API implementation and test
 <table>
   <tr>
     <td width="36%" valign="top">
-      <a href="https://github.com/Vhm36/Booking"><img src="./assets/beautybook.svg" width="100%" alt="BeautyBook project artwork" /></a>
+      <a href="https://github.com/Vhm36/Booking"><img src="https://raw.githubusercontent.com/Vhm36/Vhm36/main/assets/beautybook.svg" width="100%" alt="BeautyBook project artwork" /></a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/Vhm36/Booking">BeautyBook</a></h3>
@@ -29,7 +29,7 @@ I enjoy taking an idea from interface design through API implementation and test
   </tr>
   <tr>
     <td width="36%" valign="top">
-      <a href="https://github.com/Vhm36/nhahangcayphuong2025"><img src="./assets/cay-phuong.svg" width="100%" alt="Cây Phượng Restaurant project artwork" /></a>
+      <a href="https://github.com/Vhm36/nhahangcayphuong2025"><img src="https://raw.githubusercontent.com/Vhm36/Vhm36/main/assets/cay-phuong.svg" width="100%" alt="Cây Phượng Restaurant project artwork" /></a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/Vhm36/nhahangcayphuong2025">Cây Phượng Restaurant</a></h3>
@@ -39,7 +39,7 @@ I enjoy taking an idea from interface design through API implementation and test
   </tr>
   <tr>
     <td width="36%" valign="top">
-      <a href="https://github.com/Vhm36/App_student_demo"><img src="./assets/teaching-assignment-ui.svg" width="100%" alt="Teaching Assignment UI project artwork" /></a>
+      <a href="https://github.com/Vhm36/App_student_demo"><img src="https://raw.githubusercontent.com/Vhm36/Vhm36/main/assets/teaching-assignment-ui.svg" width="100%" alt="Teaching Assignment UI project artwork" /></a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/Vhm36/App_student_demo">Teaching Assignment UI</a></h3>
