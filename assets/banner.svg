@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Rabit — Võ Hoàng Minh</title>
+  <desc id="desc">Full-stack developer portfolio banner with an abstract blue geometric design.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#111c32"/>
+      <stop offset="1" stop-color="#172b59"/>
+    </linearGradient>
+    <linearGradient id="line" x2="1" y2="1">
+      <stop stop-color="#6ea8ff"/>
+      <stop offset="1" stop-color="#a995ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a9c4ff" stroke-opacity=".09"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <g fill="none" stroke="url(#line)" stroke-width="2" opacity=".8" transform="translate(920 150) rotate(-18)">
+      <ellipse rx="205" ry="47"/>
+      <ellipse rx="205" ry="47" transform="rotate(15)"/>
+      <ellipse rx="205" ry="47" transform="rotate(30)"/>
+      <ellipse rx="205" ry="47" transform="rotate(45)"/>
+      <ellipse rx="205" ry="47" transform="rotate(60)"/>
+      <ellipse rx="205" ry="47" transform="rotate(75)"/>
+      <ellipse rx="205" ry="47" transform="rotate(90)"/>
+      <ellipse rx="205" ry="47" transform="rotate(105)"/>
+      <ellipse rx="205" ry="47" transform="rotate(120)"/>
+      <ellipse rx="205" ry="47" transform="rotate(135)"/>
+      <ellipse rx="205" ry="47" transform="rotate(150)"/>
+      <ellipse rx="205" ry="47" transform="rotate(165)"/>
+    </g>
+    <rect x="56" y="48" width="32" height="5" rx="2.5" fill="#79a8ff"/>
+    <text x="56" y="86" fill="#a9c4ff" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">RABIT / PORTFOLIO</text>
+    <text x="53" y="155" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="57" font-weight="700">Võ Hoàng Minh</text>
+    <text x="56" y="199" fill="#d5e2ff" font-family="Segoe UI,Arial,sans-serif" font-size="25">Full-stack developer</text>
+    <text x="56" y="258" fill="#9bb5e7" font-family="Consolas,monospace" font-size="14" letter-spacing="1.5">WEB PRODUCTS  /  UI DESIGN  /  BACKEND</text>
+  </g>
+</svg>
