@@ -1,18 +1,31 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Vhm36/Vhm36/main/assets/banner.svg" width="100%" alt="Rabit — Võ Hoàng Minh, full-stack developer" />
+  <img src="https://raw.githubusercontent.com/Vhm36/Vhm36/main/assets/intro.svg" width="900" alt="Võ Hoàng Minh · Rabit — Full-stack developer" />
+  <br />
+  <a href="https://github.com/Vhm36?tab=followers"><img src="https://img.shields.io/github/followers/Vhm36?style=flat-square&logo=github&label=Followers&labelColor=17243b&color=527de8" alt="GitHub followers" /></a>
+  <img src="https://img.shields.io/badge/Focus-Full--stack%20Development-527de8?style=flat-square&labelColor=17243b" alt="Full-stack development" />
+  <img src="https://img.shields.io/badge/Build-Web%20%26%20UI%2FUX-527de8?style=flat-square&labelColor=17243b" alt="Web and UI/UX" />
 </div>
 
-<p align="center">
+---
+
+## About me
+
+I'm **Võ Hoàng Minh (Rabit)**, a full-stack developer from Vietnam. I build web applications that connect clear, usable interfaces with dependable backend services.
+
+My work includes appointment booking, restaurant and homestay experiences, and education interfaces. I enjoy moving from Figma concepts to working screens, APIs and tested features.
+
+| Area | Focus |
+| :--- | :--- |
+| **Full-stack development** | Booking flows, web applications and end-to-end features |
+| **Frontend** | React, HTML, CSS, JavaScript and responsive interfaces |
+| **Backend** | Node.js, NestJS, Rust, Axum and REST APIs |
+| **Data & design** | MySQL, customer analytics, Figma and UI/UX design |
+
+<p>
   <a href="#selected-projects">Selected projects</a> ·
   <a href="#technical-toolkit">Technical toolkit</a> ·
   <a href="https://github.com/Vhm36?tab=repositories">All repositories</a>
 </p>
-
-## About me
-
-I'm **Võ Hoàng Minh (Rabit)**, a full-stack developer interested in building useful web products with clear interfaces and dependable backends. My work spans booking systems, restaurant experiences and education interfaces.
-
-I enjoy taking an idea from interface design through API implementation and testing. I'm open to opportunities in full-stack and web development.
 
 ## Selected projects
 
