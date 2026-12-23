@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="title desc">
+  <title id="title">Cây Phượng Restaurant</title>
+  <desc id="desc">Illustration of a restaurant website and mobile app.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#fff1d9"/>
+      <stop offset="1" stop-color="#e6aa82"/>
+    </linearGradient>
+    <linearGradient id="banner" x2="1" y2="1">
+      <stop stop-color="#94422c"/>
+      <stop offset="1" stop-color="#d78347"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="705" cy="65" r="145" fill="#fff7e8" opacity=".55"/>
+  <circle cx="75" cy="470" r="145" fill="#bd6444" opacity=".16"/>
+  <rect x="74" y="86" width="570" height="336" rx="22" fill="#693627" opacity=".18"/>
+  <rect x="65" y="75" width="570" height="336" rx="22" fill="#fffaf0"/>
+  <path d="M65 112h570" stroke="#e9d6bd" stroke-width="2"/>
+  <g fill="#c8704b"><circle cx="88" cy="94" r="5"/><circle cx="105" cy="94" r="5"/><circle cx="122" cy="94" r="5"/></g>
+  <rect x="88" y="132" width="523" height="165" rx="14" fill="url(#banner)"/>
+  <g fill="#fff1d5" font-family="Georgia,serif">
+    <text x="110" y="186" font-size="27" font-weight="bold">Cây Phượng</text>
+    <text x="111" y="212" font-size="15">Restaurant</text>
+  </g>
+  <circle cx="501" cy="214" r="64" fill="#f7d8a7"/>
+  <circle cx="501" cy="214" r="51" fill="#fff0cf"/>
+  <g fill="#b74e32"><ellipse cx="488" cy="204" rx="19" ry="13" transform="rotate(-24 488 204)"/><ellipse cx="517" cy="228" rx="18" ry="12"/></g>
+  <g fill="#66834a"><ellipse cx="510" cy="193" rx="8" ry="18" transform="rotate(35 510 193)"/><ellipse cx="483" cy="230" rx="8" ry="15" transform="rotate(-40 483 230)"/></g>
+  <g fill="#eed8b9"><rect x="88" y="316" width="154" height="72" rx="9"/><rect x="260" y="316" width="154" height="72" rx="9"/><rect x="432" y="316" width="154" height="72" rx="9"/></g>
+  <rect x="586" y="169" width="151" height="279" rx="25" fill="#693627" opacity=".2"/>
+  <rect x="580" y="161" width="151" height="279" rx="25" fill="#743b2b"/>
+  <rect x="588" y="170" width="135" height="261" rx="18" fill="#fffaf0"/>
+  <rect x="625" y="177" width="61" height="7" rx="4" fill="#743b2b"/>
+  <rect x="599" y="198" width="113" height="74" rx="10" fill="#d78347"/>
+  <circle cx="655" cy="235" r="24" fill="#ffe1aa"/>
+  <g fill="#ecd7b8"><rect x="599" y="285" width="113" height="35" rx="7"/><rect x="599" y="328" width="113" height="35" rx="7"/><rect x="599" y="371" width="113" height="35" rx="7"/></g>
+</svg>

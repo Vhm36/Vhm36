@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="ta-title ta-desc">
+  <title id="ta-title">Teaching Assignment UI</title>
+  <desc id="ta-desc">Pale blue cover art with stacked assignment sheets, checklists and a due-date note.</desc>
+  <defs>
+    <linearGradient id="ta-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f4ff"/>
+      <stop offset="1" stop-color="#b9c9f0"/>
+    </linearGradient>
+    <linearGradient id="ta-sheet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f2f5ff"/>
+    </linearGradient>
+    <pattern id="ta-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#344c86" opacity=".16"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#ta-bg)"/>
+  <rect width="800" height="500" fill="url(#ta-grid)"/>
+  <circle cx="682" cy="70" r="170" fill="#ffffff" opacity=".45"/>
+  <circle cx="92" cy="446" r="150" fill="#8fa7dc" opacity=".3"/>
+  <path d="M0 455c115-38 225-5 360-22s256-45 440-5v72H0z" fill="#7d96cd" opacity=".2"/>
+
+  <!-- Back sheets -->
+  <g transform="rotate(9 640 248)">
+    <rect x="512" y="98" width="268" height="310" rx="24" fill="#9fb4e3"/>
+  </g>
+  <g transform="rotate(3 626 245)">
+    <rect x="494" y="92" width="268" height="312" rx="24" fill="#d7e1fa"/>
+  </g>
+
+  <!-- Front assignment sheet -->
+  <g transform="rotate(-2 610 244)">
+    <rect x="486" y="88" width="286" height="324" rx="24" fill="#1c2c56" opacity=".16"/>
+    <rect x="478" y="78" width="286" height="324" rx="24" fill="url(#ta-sheet)"/>
+
+    <rect x="506" y="102" width="116" height="24" rx="12" fill="#e4ebfc"/>
+    <text x="522" y="119" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#3f5591">ASSIGNMENT 03</text>
+    <circle cx="726" cy="114" r="14" fill="#f4d8b7"/>
+    <circle cx="726" cy="114" r="5" fill="#b45e2d"/>
+
+    <rect x="506" y="146" width="172" height="16" rx="8" fill="#2b3f78"/>
+    <rect x="506" y="172" width="118" height="10" rx="5" fill="#9baad0"/>
+
+    <g>
+      <rect x="506" y="208" width="20" height="20" rx="6" fill="#2e8b68"/>
+      <path d="M511 218l4 4 7-8" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="538" y="212" width="168" height="11" rx="5.5" fill="#5b6e9e"/>
+
+      <rect x="506" y="246" width="20" height="20" rx="6" fill="#2e8b68"/>
+      <path d="M511 256l4 4 7-8" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="538" y="250" width="138" height="11" rx="5.5" fill="#5b6e9e"/>
+
+      <rect x="506" y="284" width="20" height="20" rx="6" fill="none" stroke="#a6b4d6" stroke-width="2"/>
+      <rect x="538" y="288" width="154" height="11" rx="5.5" fill="#c2cce3"/>
+
+      <rect x="506" y="322" width="20" height="20" rx="6" fill="none" stroke="#a6b4d6" stroke-width="2"/>
+      <rect x="538" y="326" width="110" height="11" rx="5.5" fill="#c2cce3"/>
+    </g>
+
+    <rect x="506" y="364" width="228" height="1.5" fill="#e0e7f6"/>
+    <rect x="506" y="376" width="76" height="8" rx="4" fill="#b9c4de"/>
+    <!-- progress bar -->
+    <rect x="614" y="375" width="120" height="10" rx="5" fill="#e2e9f8"/>
+    <rect x="614" y="375" width="74" height="10" rx="5" fill="#b45e2d"/>
+  </g>
+
+  <!-- Sticky due-date note -->
+  <g transform="rotate(-7 682 404)">
+    <rect x="612" y="366" width="146" height="74" rx="12" fill="#b45e2d" opacity=".22" transform="translate(3 5)"/>
+    <rect x="606" y="360" width="146" height="74" rx="12" fill="#f6d7b6"/>
+    <text x="624" y="390" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#8f4a20">DUE DATE</text>
+    <text x="624" y="418" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#5a2d12">Friday</text>
+  </g>
+
+  <!-- Sparkles -->
+  <g fill="#ffffff" opacity=".8">
+    <path d="M430 130l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+    <circle cx="420" cy="410" r="5"/>
+    <circle cx="746" cy="206" r="4"/>
+  </g>
+
+  <!-- Title -->
+  <text x="62" y="156" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" letter-spacing="-2.5" fill="#1c2c56">Teaching</text>
+  <text x="62" y="222" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" letter-spacing="-2.5" fill="#1c2c56">Assignment</text>
+  <text x="62" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="70" font-style="italic" font-weight="700" fill="#b0552a">UI</text>
+  <path d="M154 282h74" stroke="#b0552a" stroke-width="4" stroke-linecap="round"/>
+  <text x="66" y="340" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="3" fill="#3b4d7f">LESS ADMIN. MORE TEACHING.</text>
+</svg>

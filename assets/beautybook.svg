@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="bb-title bb-desc">
+  <title id="bb-title">BeautyBook</title>
+  <desc id="bb-desc">Soft rose cover art with a stylized appointment card and calendar.</desc>
+  <defs>
+    <linearGradient id="bb-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faece6"/>
+      <stop offset="1" stop-color="#e5aebe"/>
+    </linearGradient>
+    <linearGradient id="bb-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf6"/>
+      <stop offset="1" stop-color="#fbeadf"/>
+    </linearGradient>
+    <linearGradient id="bb-mirror" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7f1" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f6c5d0" stop-opacity=".25"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bb-bg)"/>
+  <circle cx="676" cy="70" r="190" fill="#fff6ef" opacity=".55"/>
+  <circle cx="96" cy="448" r="170" fill="#cf8ca3" opacity=".38"/>
+  <circle cx="742" cy="430" r="100" fill="#f6d5cf" opacity=".5"/>
+
+  <!-- Hand mirror illustration -->
+  <g transform="translate(176 318) rotate(-14)">
+    <rect x="-8" y="68" width="16" height="138" rx="8" fill="#9e4f69"/>
+    <rect x="-30" y="192" width="60" height="22" rx="11" fill="#9e4f69"/>
+    <circle cx="0" cy="0" r="94" fill="#9e4f69"/>
+    <circle cx="0" cy="0" r="80" fill="url(#bb-mirror)"/>
+    <path d="M-44-18c10-30 42-46 66-38" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+    <circle cx="-30" cy="30" r="7" fill="#fff" opacity=".5"/>
+  </g>
+
+  <!-- Sparkles -->
+  <g fill="#fff8f2" opacity=".85">
+    <path d="M304 118l7 17 17 7-17 7-7 17-7-17-17-7 17-7z"/>
+    <path d="M380 400l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+    <circle cx="336" cy="356" r="5"/>
+    <circle cx="398" cy="142" r="4"/>
+  </g>
+
+  <!-- Appointment card -->
+  <g transform="rotate(6 590 262)">
+    <rect x="468" y="108" width="292" height="318" rx="30" fill="#8a3f59" opacity=".2"/>
+    <rect x="456" y="94" width="292" height="318" rx="30" fill="url(#bb-card)" stroke="#f3d7da" stroke-width="2"/>
+    <circle cx="492" cy="136" r="15" fill="#b65e79"/>
+    <circle cx="492" cy="136" r="6" fill="#fff5ef"/>
+    <rect x="520" y="126" width="112" height="15" rx="7.5" fill="#7a3f53"/>
+    <rect x="520" y="150" width="72" height="9" rx="4.5" fill="#b18b96"/>
+
+    <circle cx="498" cy="214" r="27" fill="#f5d5dc"/>
+    <circle cx="498" cy="214" r="8" fill="#b65e79"/>
+    <rect x="546" y="198" width="150" height="11" rx="5.5" fill="#693445" opacity=".7"/>
+    <rect x="546" y="219" width="104" height="9" rx="4.5" fill="#b18b96"/>
+
+    <circle cx="498" cy="288" r="27" fill="#f5d5dc"/>
+    <circle cx="498" cy="288" r="8" fill="#b65e79"/>
+    <rect x="546" y="272" width="128" height="11" rx="5.5" fill="#693445" opacity=".7"/>
+    <rect x="546" y="293" width="86" height="9" rx="4.5" fill="#b18b96"/>
+
+    <rect x="482" y="340" width="240" height="1.5" fill="#ead0d5"/>
+    <rect x="482" y="360" width="126" height="30" rx="15" fill="#1e4d3c"/>
+    <rect x="505" y="370" width="80" height="10" rx="5" fill="#f7f1e4" opacity=".9"/>
+    <circle cx="686" cy="375" r="16" fill="#f1dfb8"/>
+    <path d="M679 375l5 5 10-10" fill="none" stroke="#7a5a1d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Title -->
+  <text x="64" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" letter-spacing="-2" fill="#522235">BeautyBook</text>
+  <text x="68" y="148" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="4" fill="#8a4560">BOOKING, SIMPLIFIED</text>
+  <path d="M68 174h84" stroke="#b65e79" stroke-width="4" stroke-linecap="round"/>
+</svg>
